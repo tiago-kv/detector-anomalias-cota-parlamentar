@@ -1,0 +1,33 @@
+{
+  "gerado_em_utc": "2026-12-07T17:46:18Z",
+  "registros_brutos": 442023,
+  "estornos_ou_nao_positivos_removidos": 19897,
+  "pct_estornos": 4.5,
+  "valor_estornos_brl": -23617373.58,
+  "registros_positivos_modelagem": 422126,
+  "valor_total_liquido_brl": 514355255.57,
+  "datas_emissao_ausentes_imputadas": 17296,
+  "parlamentares_unicos": 628,
+  "fornecedores_unicos": 32363,
+  "subcotas_unicas": 19,
+  "distribuicao_ano": {
+    "2024": {
+      "notas": 221119,
+      "valor_total_brl": 264089931.55
+    },
+    "2025": {
+      "notas": 201007,
+      "valor_total_brl": 250265324.02
+    }
+  },
+  "prevalencia_red_flags": {
+    "duplicata_exata": 16976,
+    "rf_fracionamento_duplicata": 37882,
+    "rf_valor_extremo_subcota": 11687,
+    "rf_fornecedor_exclusivo_alto_valor": 14384,
+    "rf_atipico_temporal_doc": 2930,
+    "pelo_menos_1_red_flag": 59177,
+    "multi_sinal_2_ou_mais_red_flags": 7272,
+    "pct_multi_sinal": 1.723
+  }
+}
