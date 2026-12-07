@@ -1,0 +1,36 @@
+# Ambientes virtuais e segredos (nunca versionar)
+.venv/
+venv/
+.env
+.env.*
+
+# Dados brutos e processados pesados (reproduziveis via src/download_data.py e src/features.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.zip
+*.csv
+
+# Modelos serializados e caches
+models/
+*.pkl
+*.joblib
+*.bin
+*.h5
+.cache/
+
+# Python / Jupyter / Testes / OS
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+*.log
