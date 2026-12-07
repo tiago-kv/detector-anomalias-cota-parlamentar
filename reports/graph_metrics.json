@@ -1,0 +1,297 @@
+{
+  "rede_completa": {
+    "n_parlamentares": 628,
+    "n_fornecedores": 32363,
+    "n_arestas": 72390,
+    "componentes_conexos": 1,
+    "grau_medio_parlamentar": 115.27,
+    "grau_medio_fornecedor": 2.24,
+    "gasto_total_mi_brl": 514.36
+  },
+  "single_client_vendors": {
+    "limiar_brl": 100000.0,
+    "total_exclusivos_todos": 21272,
+    "pct_fornecedores_exclusivos": 65.73,
+    "exclusivos_alto_valor_cnpj": 556,
+    "valor_exclusivos_alto_valor_mi_brl": 107.81,
+    "pct_gasto_exclusivos_alto_valor": 20.96,
+    "por_subcota": [
+      {
+        "subcota_principal": "Divulgação Parlamentar",
+        "n_fornecedores": 324,
+        "valor_mi": 67.35
+      },
+      {
+        "subcota_principal": "Locação de Veículos",
+        "n_fornecedores": 117,
+        "valor_mi": 21.88
+      },
+      {
+        "subcota_principal": "Manutenção de Escritório",
+        "n_fornecedores": 95,
+        "valor_mi": 15.69
+      },
+      {
+        "subcota_principal": "Combustíveis e Lubrificantes",
+        "n_fornecedores": 10,
+        "valor_mi": 1.38
+      },
+      {
+        "subcota_principal": "Segurança Especializada",
+        "n_fornecedores": 8,
+        "valor_mi": 1.23
+      },
+      {
+        "subcota_principal": "Locação de Aeronaves",
+        "n_fornecedores": 2,
+        "valor_mi": 0.28
+      }
+    ],
+    "top_10_exclusivos_mascarados": [
+      {
+        "fornecedor_mask": "36.899.***/****-92",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "RR",
+        "vlr_total_brl": 854166.67
+      },
+      {
+        "fornecedor_mask": "07.538.***/****-14",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "MG",
+        "vlr_total_brl": 632158.9
+      },
+      {
+        "fornecedor_mask": "07.436.***/****-86",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "PR",
+        "vlr_total_brl": 632154.1
+      },
+      {
+        "fornecedor_mask": "36.006.***/****-78",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "GO",
+        "vlr_total_brl": 600000.0
+      },
+      {
+        "fornecedor_mask": "29.125.***/****-63",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "MG",
+        "vlr_total_brl": 532193.7
+      },
+      {
+        "fornecedor_mask": "40.121.***/****-95",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "RJ",
+        "vlr_total_brl": 500050.0
+      },
+      {
+        "fornecedor_mask": "49.677.***/****-60",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "AP",
+        "vlr_total_brl": 497500.0
+      },
+      {
+        "fornecedor_mask": "28.246.***/****-70",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "PR",
+        "vlr_total_brl": 475000.0
+      },
+      {
+        "fornecedor_mask": "22.154.***/****-97",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "RJ",
+        "vlr_total_brl": 463000.0
+      },
+      {
+        "fornecedor_mask": "00.404.***/****-09",
+        "subcota_principal": "Divulgação Parlamentar",
+        "ufs_atendidas": "SE",
+        "vlr_total_brl": 461309.1
+      }
+    ]
+  },
+  "faixas_concentracao_grau": [
+    {
+      "faixa_grau": "Exclusivo (1 parl.)",
+      "n_fornecedores": 21272,
+      "pct_fornecedores": 65.73,
+      "valor_mi_brl": 220.33,
+      "pct_gasto_total": 42.84
+    },
+    {
+      "faixa_grau": "Restrito (2–5 parl.)",
+      "n_fornecedores": 9435,
+      "pct_fornecedores": 29.15,
+      "valor_mi_brl": 118.81,
+      "pct_gasto_total": 23.1
+    },
+    {
+      "faixa_grau": "Intermediário (6–20)",
+      "n_fornecedores": 1473,
+      "pct_fornecedores": 4.55,
+      "valor_mi_brl": 43.11,
+      "pct_gasto_total": 8.38
+    },
+    {
+      "faixa_grau": "Hub Nacional (21+)",
+      "n_fornecedores": 183,
+      "pct_fornecedores": 0.57,
+      "valor_mi_brl": 132.1,
+      "pct_gasto_total": 25.68
+    }
+  ],
+  "nucleo_comunidades": {
+    "limiar_aresta_brl": 20000.0,
+    "nos_nucleo": 3674,
+    "arestas_nucleo": 5041,
+    "modularidade_louvain_greedy": 0.7595,
+    "top_comunidades": [
+      {
+        "comunidade_id": 1,
+        "n_parlamentares": 78,
+        "n_fornecedores": 324,
+        "uf_predominante": "RJ",
+        "share_uf_predominante_pct": 32.1,
+        "volume_mi_brl": 44.31
+      },
+      {
+        "comunidade_id": 2,
+        "n_parlamentares": 42,
+        "n_fornecedores": 202,
+        "uf_predominante": "MG",
+        "share_uf_predominante_pct": 45.2,
+        "volume_mi_brl": 24.86
+      },
+      {
+        "comunidade_id": 3,
+        "n_parlamentares": 31,
+        "n_fornecedores": 155,
+        "uf_predominante": "SP",
+        "share_uf_predominante_pct": 22.6,
+        "volume_mi_brl": 16.81
+      },
+      {
+        "comunidade_id": 4,
+        "n_parlamentares": 27,
+        "n_fornecedores": 142,
+        "uf_predominante": "SP",
+        "share_uf_predominante_pct": 37.0,
+        "volume_mi_brl": 16.32
+      },
+      {
+        "comunidade_id": 5,
+        "n_parlamentares": 33,
+        "n_fornecedores": 122,
+        "uf_predominante": "BA",
+        "share_uf_predominante_pct": 39.4,
+        "volume_mi_brl": 18.18
+      },
+      {
+        "comunidade_id": 6,
+        "n_parlamentares": 25,
+        "n_fornecedores": 120,
+        "uf_predominante": "SP",
+        "share_uf_predominante_pct": 16.0,
+        "volume_mi_brl": 13.08
+      },
+      {
+        "comunidade_id": 7,
+        "n_parlamentares": 14,
+        "n_fornecedores": 75,
+        "uf_predominante": "SP",
+        "share_uf_predominante_pct": 35.7,
+        "volume_mi_brl": 8.39
+      },
+      {
+        "comunidade_id": 8,
+        "n_parlamentares": 13,
+        "n_fornecedores": 74,
+        "uf_predominante": "ES",
+        "share_uf_predominante_pct": 23.1,
+        "volume_mi_brl": 6.67
+      }
+    ]
+  },
+  "top_10_hubs_mascarados": [
+    {
+      "fornecedor_mask": "00.000.***/****-06",
+      "subcota_principal": "Telefonia",
+      "grau_parlamentares": 608,
+      "n_ufs": 27,
+      "vlr_total_brl": 38310.7,
+      "pagerank_core": 0.0
+    },
+    {
+      "fornecedor_mask": "02.012.***/****-60",
+      "subcota_principal": "Passagem Aérea (SIGEPA)",
+      "grau_parlamentares": 574,
+      "n_ufs": 28,
+      "vlr_total_brl": 56561684.01,
+      "pagerank_core": 0.050554
+    },
+    {
+      "fornecedor_mask": "07.575.***/****-59",
+      "subcota_principal": "Passagem Aérea (SIGEPA)",
+      "grau_parlamentares": 549,
+      "n_ufs": 28,
+      "vlr_total_brl": 18711849.34,
+      "pagerank_core": 0.014708
+    },
+    {
+      "fornecedor_mask": "09.296.***/****-60",
+      "subcota_principal": "Passagem Aérea (SIGEPA)",
+      "grau_parlamentares": 483,
+      "n_ufs": 27,
+      "vlr_total_brl": 14484897.37,
+      "pagerank_core": 0.01143
+    },
+    {
+      "fornecedor_mask": "12.132.***/****-00",
+      "subcota_principal": "Manutenção de Escritório",
+      "grau_parlamentares": 330,
+      "n_ufs": 28,
+      "vlr_total_brl": 995262.05,
+      "pagerank_core": 0.000194
+    },
+    {
+      "fornecedor_mask": "00.000.***/****-01",
+      "subcota_principal": "Telefonia",
+      "grau_parlamentares": 276,
+      "n_ufs": 27,
+      "vlr_total_brl": 1642339.61,
+      "pagerank_core": 0.0
+    },
+    {
+      "fornecedor_mask": "08.202.***/****-15",
+      "subcota_principal": "Combustíveis e Lubrificantes",
+      "grau_parlamentares": 276,
+      "n_ufs": 28,
+      "vlr_total_brl": 203874.31,
+      "pagerank_core": 0.0
+    },
+    {
+      "fornecedor_mask": "02.558.***/****-62",
+      "subcota_principal": "Telefonia",
+      "grau_parlamentares": 261,
+      "n_ufs": 27,
+      "vlr_total_brl": 2972648.87,
+      "pagerank_core": 0.001516
+    },
+    {
+      "fornecedor_mask": "00.692.***/****-11",
+      "subcota_principal": "Combustíveis e Lubrificantes",
+      "grau_parlamentares": 224,
+      "n_ufs": 28,
+      "vlr_total_brl": 275378.89,
+      "pagerank_core": 0.0
+    },
+    {
+      "fornecedor_mask": "00.306.***/****-12",
+      "subcota_principal": "Combustíveis e Lubrificantes",
+      "grau_parlamentares": 219,
+      "n_ufs": 28,
+      "vlr_total_brl": 513701.17,
+      "pagerank_core": 0.000109
+    }
+  ]
+}

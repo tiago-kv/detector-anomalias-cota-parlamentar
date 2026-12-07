@@ -1,0 +1,998 @@
+{
+  "n_notas_avaliadas": 422126,
+  "valor_total_avaliado_brl": 514355255.57,
+  "lift_curves": {
+    "baseline_mad": [
+      {
+        "top_k_pct": 0.5,
+        "notas_auditadas": 2111,
+        "reducao_esforco_pct": 99.5,
+        "recall_alto_risco_pct": 7.98,
+        "lift_alto_risco": 15.95,
+        "recall_valor_risco_pct": 8.6,
+        "lift_valor_risco": 17.2,
+        "recall_duplicatas_exatas_pct": 1.31,
+        "lift_duplicatas_exatas": 2.62,
+        "share_gasto_total_pct": 2.59
+      },
+      {
+        "top_k_pct": 1.0,
+        "notas_auditadas": 4221,
+        "reducao_esforco_pct": 99.0,
+        "recall_alto_risco_pct": 11.87,
+        "lift_alto_risco": 11.87,
+        "recall_valor_risco_pct": 13.56,
+        "lift_valor_risco": 13.56,
+        "recall_duplicatas_exatas_pct": 1.67,
+        "lift_duplicatas_exatas": 1.67,
+        "share_gasto_total_pct": 4.28
+      },
+      {
+        "top_k_pct": 2.0,
+        "notas_auditadas": 8443,
+        "reducao_esforco_pct": 98.0,
+        "recall_alto_risco_pct": 29.73,
+        "lift_alto_risco": 14.87,
+        "recall_valor_risco_pct": 34.04,
+        "lift_valor_risco": 17.02,
+        "recall_duplicatas_exatas_pct": 2.88,
+        "lift_duplicatas_exatas": 1.44,
+        "share_gasto_total_pct": 10.32
+      },
+      {
+        "top_k_pct": 5.0,
+        "notas_auditadas": 21106,
+        "reducao_esforco_pct": 95.0,
+        "recall_alto_risco_pct": 83.29,
+        "lift_alto_risco": 16.66,
+        "recall_valor_risco_pct": 86.43,
+        "lift_valor_risco": 17.29,
+        "recall_duplicatas_exatas_pct": 5.83,
+        "lift_duplicatas_exatas": 1.17,
+        "share_gasto_total_pct": 25.78
+      },
+      {
+        "top_k_pct": 10.0,
+        "notas_auditadas": 42213,
+        "reducao_esforco_pct": 90.0,
+        "recall_alto_risco_pct": 92.18,
+        "lift_alto_risco": 9.22,
+        "recall_valor_risco_pct": 96.58,
+        "lift_valor_risco": 9.66,
+        "recall_duplicatas_exatas_pct": 17.7,
+        "lift_duplicatas_exatas": 1.77,
+        "share_gasto_total_pct": 39.89
+      },
+      {
+        "top_k_pct": 20.0,
+        "notas_auditadas": 84425,
+        "reducao_esforco_pct": 80.0,
+        "recall_alto_risco_pct": 98.25,
+        "lift_alto_risco": 4.91,
+        "recall_valor_risco_pct": 99.5,
+        "lift_valor_risco": 4.97,
+        "recall_duplicatas_exatas_pct": 43.23,
+        "lift_duplicatas_exatas": 2.16,
+        "share_gasto_total_pct": 54.59
+      }
+    ],
+    "isolation_forest": [
+      {
+        "top_k_pct": 0.5,
+        "notas_auditadas": 2111,
+        "reducao_esforco_pct": 99.5,
+        "recall_alto_risco_pct": 9.19,
+        "lift_alto_risco": 18.37,
+        "recall_valor_risco_pct": 17.11,
+        "lift_valor_risco": 34.21,
+        "recall_duplicatas_exatas_pct": 0.77,
+        "lift_duplicatas_exatas": 1.54,
+        "share_gasto_total_pct": 4.99
+      },
+      {
+        "top_k_pct": 1.0,
+        "notas_auditadas": 4221,
+        "reducao_esforco_pct": 99.0,
+        "recall_alto_risco_pct": 16.82,
+        "lift_alto_risco": 16.82,
+        "recall_valor_risco_pct": 26.33,
+        "lift_valor_risco": 26.33,
+        "recall_duplicatas_exatas_pct": 1.76,
+        "lift_duplicatas_exatas": 1.76,
+        "share_gasto_total_pct": 7.99
+      },
+      {
+        "top_k_pct": 2.0,
+        "notas_auditadas": 8443,
+        "reducao_esforco_pct": 98.0,
+        "recall_alto_risco_pct": 29.87,
+        "lift_alto_risco": 14.93,
+        "recall_valor_risco_pct": 40.62,
+        "lift_valor_risco": 20.31,
+        "recall_duplicatas_exatas_pct": 3.61,
+        "lift_duplicatas_exatas": 1.8,
+        "share_gasto_total_pct": 12.87
+      },
+      {
+        "top_k_pct": 5.0,
+        "notas_auditadas": 21106,
+        "reducao_esforco_pct": 95.0,
+        "recall_alto_risco_pct": 57.47,
+        "lift_alto_risco": 11.49,
+        "recall_valor_risco_pct": 65.36,
+        "lift_valor_risco": 13.07,
+        "recall_duplicatas_exatas_pct": 8.94,
+        "lift_duplicatas_exatas": 1.79,
+        "share_gasto_total_pct": 23.14
+      },
+      {
+        "top_k_pct": 10.0,
+        "notas_auditadas": 42213,
+        "reducao_esforco_pct": 90.0,
+        "recall_alto_risco_pct": 73.64,
+        "lift_alto_risco": 7.36,
+        "recall_valor_risco_pct": 81.62,
+        "lift_valor_risco": 8.16,
+        "recall_duplicatas_exatas_pct": 17.4,
+        "lift_duplicatas_exatas": 1.74,
+        "share_gasto_total_pct": 33.16
+      },
+      {
+        "top_k_pct": 20.0,
+        "notas_auditadas": 84425,
+        "reducao_esforco_pct": 80.0,
+        "recall_alto_risco_pct": 90.42,
+        "lift_alto_risco": 4.52,
+        "recall_valor_risco_pct": 95.94,
+        "lift_valor_risco": 4.8,
+        "recall_duplicatas_exatas_pct": 34.41,
+        "lift_duplicatas_exatas": 1.72,
+        "share_gasto_total_pct": 47.9
+      }
+    ],
+    "lof_subcota": [
+      {
+        "top_k_pct": 0.5,
+        "notas_auditadas": 2111,
+        "reducao_esforco_pct": 99.5,
+        "recall_alto_risco_pct": 0.29,
+        "lift_alto_risco": 0.58,
+        "recall_valor_risco_pct": 0.21,
+        "lift_valor_risco": 0.43,
+        "recall_duplicatas_exatas_pct": 0.32,
+        "lift_duplicatas_exatas": 0.64,
+        "share_gasto_total_pct": 0.19
+      },
+      {
+        "top_k_pct": 1.0,
+        "notas_auditadas": 4221,
+        "reducao_esforco_pct": 99.0,
+        "recall_alto_risco_pct": 2.2,
+        "lift_alto_risco": 2.2,
+        "recall_valor_risco_pct": 1.77,
+        "lift_valor_risco": 1.77,
+        "recall_duplicatas_exatas_pct": 0.85,
+        "lift_duplicatas_exatas": 0.85,
+        "share_gasto_total_pct": 1.16
+      },
+      {
+        "top_k_pct": 2.0,
+        "notas_auditadas": 8443,
+        "reducao_esforco_pct": 98.0,
+        "recall_alto_risco_pct": 6.66,
+        "lift_alto_risco": 3.33,
+        "recall_valor_risco_pct": 6.72,
+        "lift_valor_risco": 3.36,
+        "recall_duplicatas_exatas_pct": 2.4,
+        "lift_duplicatas_exatas": 1.2,
+        "share_gasto_total_pct": 4.37
+      },
+      {
+        "top_k_pct": 5.0,
+        "notas_auditadas": 21106,
+        "reducao_esforco_pct": 95.0,
+        "recall_alto_risco_pct": 21.08,
+        "lift_alto_risco": 4.22,
+        "recall_valor_risco_pct": 30.24,
+        "lift_valor_risco": 6.05,
+        "recall_duplicatas_exatas_pct": 6.51,
+        "lift_duplicatas_exatas": 1.3,
+        "share_gasto_total_pct": 18.08
+      },
+      {
+        "top_k_pct": 10.0,
+        "notas_auditadas": 42213,
+        "reducao_esforco_pct": 90.0,
+        "recall_alto_risco_pct": 47.73,
+        "lift_alto_risco": 4.77,
+        "recall_valor_risco_pct": 63.24,
+        "lift_valor_risco": 6.32,
+        "recall_duplicatas_exatas_pct": 11.77,
+        "lift_duplicatas_exatas": 1.18,
+        "share_gasto_total_pct": 40.87
+      },
+      {
+        "top_k_pct": 20.0,
+        "notas_auditadas": 84425,
+        "reducao_esforco_pct": 80.0,
+        "recall_alto_risco_pct": 94.64,
+        "lift_alto_risco": 4.73,
+        "recall_valor_risco_pct": 98.22,
+        "lift_valor_risco": 4.91,
+        "recall_duplicatas_exatas_pct": 25.54,
+        "lift_duplicatas_exatas": 1.28,
+        "share_gasto_total_pct": 72.03
+      }
+    ],
+    "ensemble_consenso": [
+      {
+        "top_k_pct": 0.5,
+        "notas_auditadas": 2111,
+        "reducao_esforco_pct": 99.5,
+        "recall_alto_risco_pct": 9.35,
+        "lift_alto_risco": 18.7,
+        "recall_valor_risco_pct": 17.49,
+        "lift_valor_risco": 34.98,
+        "recall_duplicatas_exatas_pct": 1.11,
+        "lift_duplicatas_exatas": 2.23,
+        "share_gasto_total_pct": 5.2
+      },
+      {
+        "top_k_pct": 1.0,
+        "notas_auditadas": 4221,
+        "reducao_esforco_pct": 99.0,
+        "recall_alto_risco_pct": 18.92,
+        "lift_alto_risco": 18.92,
+        "recall_valor_risco_pct": 29.2,
+        "lift_valor_risco": 29.2,
+        "recall_duplicatas_exatas_pct": 2.17,
+        "lift_duplicatas_exatas": 2.17,
+        "share_gasto_total_pct": 8.87
+      },
+      {
+        "top_k_pct": 2.0,
+        "notas_auditadas": 8443,
+        "reducao_esforco_pct": 98.0,
+        "recall_alto_risco_pct": 37.44,
+        "lift_alto_risco": 18.72,
+        "recall_valor_risco_pct": 47.66,
+        "lift_valor_risco": 23.83,
+        "recall_duplicatas_exatas_pct": 3.72,
+        "lift_duplicatas_exatas": 1.86,
+        "share_gasto_total_pct": 14.8
+      },
+      {
+        "top_k_pct": 5.0,
+        "notas_auditadas": 21106,
+        "reducao_esforco_pct": 95.0,
+        "recall_alto_risco_pct": 73.89,
+        "lift_alto_risco": 14.78,
+        "recall_valor_risco_pct": 81.45,
+        "lift_valor_risco": 16.29,
+        "recall_duplicatas_exatas_pct": 8.19,
+        "lift_duplicatas_exatas": 1.64,
+        "share_gasto_total_pct": 29.18
+      },
+      {
+        "top_k_pct": 10.0,
+        "notas_auditadas": 42213,
+        "reducao_esforco_pct": 90.0,
+        "recall_alto_risco_pct": 94.5,
+        "lift_alto_risco": 9.45,
+        "recall_valor_risco_pct": 98.09,
+        "lift_valor_risco": 9.81,
+        "recall_duplicatas_exatas_pct": 18.93,
+        "lift_duplicatas_exatas": 1.89,
+        "share_gasto_total_pct": 45.33
+      },
+      {
+        "top_k_pct": 20.0,
+        "notas_auditadas": 84425,
+        "reducao_esforco_pct": 80.0,
+        "recall_alto_risco_pct": 98.87,
+        "lift_alto_risco": 4.94,
+        "recall_valor_risco_pct": 99.66,
+        "lift_valor_risco": 4.98,
+        "recall_duplicatas_exatas_pct": 39.87,
+        "lift_duplicatas_exatas": 1.99,
+        "share_gasto_total_pct": 63.07
+      }
+    ]
+  },
+  "concordancia_detectores": {
+    "spearman_if_lof": 0.0724,
+    "spearman_if_mad": 0.4405,
+    "spearman_ensemble_if": 0.803,
+    "spearman_ensemble_lof": 0.5412,
+    "jaccard_e_filtragem_ruido": [
+      {
+        "top_k_pct": 1.0,
+        "n_if": 4222,
+        "n_lof": 4222,
+        "n_consenso_if_e_lof": 202,
+        "jaccard_if_lof": 0.0245,
+        "jaccard_if_mad": 0.3534,
+        "taxa_alto_risco_if_pct": 28.97,
+        "taxa_alto_risco_lof_pct": 3.79,
+        "taxa_alto_risco_consenso_pct": 28.22
+      },
+      {
+        "top_k_pct": 2.0,
+        "n_if": 8443,
+        "n_lof": 8443,
+        "n_consenso_if_e_lof": 655,
+        "jaccard_if_lof": 0.0404,
+        "jaccard_if_mad": 0.4348,
+        "taxa_alto_risco_if_pct": 25.73,
+        "taxa_alto_risco_lof_pct": 5.73,
+        "taxa_alto_risco_consenso_pct": 32.21
+      },
+      {
+        "top_k_pct": 5.0,
+        "n_if": 21107,
+        "n_lof": 21107,
+        "n_consenso_if_e_lof": 3410,
+        "jaccard_if_lof": 0.0879,
+        "jaccard_if_mad": 0.4149,
+        "taxa_alto_risco_if_pct": 19.8,
+        "taxa_alto_risco_lof_pct": 7.26,
+        "taxa_alto_risco_consenso_pct": 31.06
+      }
+    ]
+  },
+  "tipologias_por_subcota_top2": [
+    {
+      "subcota": "Divulgação Parlamentar",
+      "total_notas": 34721,
+      "notas_top2": 1408,
+      "taxa_alerta_top2_pct": 4.06,
+      "valor_top2_mi": 43.39,
+      "pct_fracionamento": 10.4,
+      "pct_valor_extremo": 86.9,
+      "pct_forn_exclusivo": 33.0,
+      "pct_atipico_temp": 30.5
+    },
+    {
+      "subcota": "Manutenção de Escritório",
+      "total_notas": 40886,
+      "notas_top2": 1819,
+      "taxa_alerta_top2_pct": 4.45,
+      "valor_top2_mi": 15.18,
+      "pct_fracionamento": 5.2,
+      "pct_valor_extremo": 93.3,
+      "pct_forn_exclusivo": 22.4,
+      "pct_atipico_temp": 50.6
+    },
+    {
+      "subcota": "Combustíveis e Lubrificantes",
+      "total_notas": 144190,
+      "notas_top2": 2293,
+      "taxa_alerta_top2_pct": 1.59,
+      "valor_top2_mi": 9.81,
+      "pct_fracionamento": 1.0,
+      "pct_valor_extremo": 64.8,
+      "pct_forn_exclusivo": 27.0,
+      "pct_atipico_temp": 0.0
+    },
+    {
+      "subcota": "Alimentação",
+      "total_notas": 20022,
+      "notas_top2": 611,
+      "taxa_alerta_top2_pct": 3.05,
+      "valor_top2_mi": 1.2,
+      "pct_fracionamento": 53.2,
+      "pct_valor_extremo": 7.4,
+      "pct_forn_exclusivo": 0.0,
+      "pct_atipico_temp": 0.0
+    },
+    {
+      "subcota": "Locação de Aeronaves",
+      "total_notas": 187,
+      "notas_top2": 18,
+      "taxa_alerta_top2_pct": 9.63,
+      "valor_top2_mi": 1.09,
+      "pct_fracionamento": 5.6,
+      "pct_valor_extremo": 61.1,
+      "pct_forn_exclusivo": 33.3,
+      "pct_atipico_temp": 16.7
+    },
+    {
+      "subcota": "Locação de Veículos",
+      "total_notas": 14606,
+      "notas_top2": 89,
+      "taxa_alerta_top2_pct": 0.61,
+      "valor_top2_mi": 0.96,
+      "pct_fracionamento": 42.7,
+      "pct_valor_extremo": 6.7,
+      "pct_forn_exclusivo": 28.1,
+      "pct_atipico_temp": 41.6
+    },
+    {
+      "subcota": "Hospedagem",
+      "total_notas": 15621,
+      "notas_top2": 206,
+      "taxa_alerta_top2_pct": 1.32,
+      "valor_top2_mi": 0.92,
+      "pct_fracionamento": 22.8,
+      "pct_valor_extremo": 59.2,
+      "pct_forn_exclusivo": 0.0,
+      "pct_atipico_temp": 4.9
+    },
+    {
+      "subcota": "Táxi, Pedágio e Estac.",
+      "total_notas": 41297,
+      "notas_top2": 1330,
+      "taxa_alerta_top2_pct": 3.22,
+      "valor_top2_mi": 0.89,
+      "pct_fracionamento": 2.9,
+      "pct_valor_extremo": 0.0,
+      "pct_forn_exclusivo": 0.2,
+      "pct_atipico_temp": 0.0
+    },
+    {
+      "subcota": "Segurança Especializada",
+      "total_notas": 990,
+      "notas_top2": 107,
+      "taxa_alerta_top2_pct": 10.81,
+      "valor_top2_mi": 0.89,
+      "pct_fracionamento": 29.0,
+      "pct_valor_extremo": 99.1,
+      "pct_forn_exclusivo": 46.7,
+      "pct_atipico_temp": 0.0
+    },
+    {
+      "subcota": "Passagem Aérea (Reembolso)",
+      "total_notas": 639,
+      "notas_top2": 57,
+      "taxa_alerta_top2_pct": 8.92,
+      "valor_top2_mi": 0.79,
+      "pct_fracionamento": 7.0,
+      "pct_valor_extremo": 68.4,
+      "pct_forn_exclusivo": 0.0,
+      "pct_atipico_temp": 19.3
+    },
+    {
+      "subcota": "Telefonia",
+      "total_notas": 28801,
+      "notas_top2": 387,
+      "taxa_alerta_top2_pct": 1.34,
+      "valor_top2_mi": 0.56,
+      "pct_fracionamento": 3.9,
+      "pct_valor_extremo": 1.3,
+      "pct_forn_exclusivo": 0.0,
+      "pct_atipico_temp": 0.0
+    },
+    {
+      "subcota": "Passagem Aérea (SIGEPA)",
+      "total_notas": 76419,
+      "notas_top2": 63,
+      "taxa_alerta_top2_pct": 0.08,
+      "valor_top2_mi": 0.21,
+      "pct_fracionamento": 54.0,
+      "pct_valor_extremo": 19.0,
+      "pct_forn_exclusivo": 0.0,
+      "pct_atipico_temp": 0.0
+    }
+  ],
+  "validacao_temporal_oot": {
+    "executado": true,
+    "train_year": 2024,
+    "test_year": 2025,
+    "train_n": 221119,
+    "test_n": 201007,
+    "lift_train_2024": [
+      {
+        "top_k_pct": 1.0,
+        "notas_auditadas": 2211,
+        "reducao_esforco_pct": 99.0,
+        "recall_alto_risco_pct": 17.48,
+        "lift_alto_risco": 17.48,
+        "recall_valor_risco_pct": 28.94,
+        "lift_valor_risco": 28.94,
+        "recall_duplicatas_exatas_pct": 1.23,
+        "lift_duplicatas_exatas": 1.23,
+        "share_gasto_total_pct": 8.58
+      },
+      {
+        "top_k_pct": 2.0,
+        "notas_auditadas": 4422,
+        "reducao_esforco_pct": 98.0,
+        "recall_alto_risco_pct": 29.39,
+        "lift_alto_risco": 14.7,
+        "recall_valor_risco_pct": 41.82,
+        "lift_valor_risco": 20.91,
+        "recall_duplicatas_exatas_pct": 2.45,
+        "lift_duplicatas_exatas": 1.22,
+        "share_gasto_total_pct": 13.29
+      },
+      {
+        "top_k_pct": 5.0,
+        "notas_auditadas": 11056,
+        "reducao_esforco_pct": 95.0,
+        "recall_alto_risco_pct": 55.63,
+        "lift_alto_risco": 11.13,
+        "recall_valor_risco_pct": 64.42,
+        "lift_valor_risco": 12.88,
+        "recall_duplicatas_exatas_pct": 7.43,
+        "lift_duplicatas_exatas": 1.49,
+        "share_gasto_total_pct": 23.43
+      }
+    ],
+    "lift_test_2025_oot": [
+      {
+        "top_k_pct": 1.0,
+        "notas_auditadas": 2010,
+        "reducao_esforco_pct": 99.0,
+        "recall_alto_risco_pct": 16.6,
+        "lift_alto_risco": 16.6,
+        "recall_valor_risco_pct": 23.93,
+        "lift_valor_risco": 23.93,
+        "recall_duplicatas_exatas_pct": 2.58,
+        "lift_duplicatas_exatas": 2.58,
+        "share_gasto_total_pct": 7.26
+      },
+      {
+        "top_k_pct": 2.0,
+        "notas_auditadas": 4020,
+        "reducao_esforco_pct": 98.0,
+        "recall_alto_risco_pct": 28.97,
+        "lift_alto_risco": 14.49,
+        "recall_valor_risco_pct": 37.99,
+        "lift_valor_risco": 18.99,
+        "recall_duplicatas_exatas_pct": 4.16,
+        "lift_duplicatas_exatas": 2.08,
+        "share_gasto_total_pct": 12.27
+      },
+      {
+        "top_k_pct": 5.0,
+        "notas_auditadas": 10050,
+        "reducao_esforco_pct": 95.0,
+        "recall_alto_risco_pct": 58.14,
+        "lift_alto_risco": 11.63,
+        "recall_valor_risco_pct": 65.06,
+        "lift_valor_risco": 13.01,
+        "recall_duplicatas_exatas_pct": 9.64,
+        "lift_duplicatas_exatas": 1.93,
+        "share_gasto_total_pct": 23.41
+      }
+    ],
+    "top100_fornecedores_persistentes_2024_2025": 55
+  },
+  "shap_explainability": {
+    "n_transacoes_shap": 500,
+    "global_importance": [
+      {
+        "feature": "robust_z_subcota",
+        "rotulo_pt": "Desvio robusto na subcota (MAD)",
+        "mean_abs_shap": 2.34898,
+        "mean_pos_shap": 2.34898
+      },
+      {
+        "feature": "robust_z_subcota_uf",
+        "rotulo_pt": "Desvio robusto na subcota+UF",
+        "mean_abs_shap": 1.7057,
+        "mean_pos_shap": 1.70392
+      },
+      {
+        "feature": "parl_share_no_mes",
+        "rotulo_pt": "Peso da nota no mês do parlamentar",
+        "mean_abs_shap": 1.56533,
+        "mean_pos_shap": 1.56347
+      },
+      {
+        "feature": "log_ratio_subcota",
+        "rotulo_pt": "Razão valor vs mediana da subcota",
+        "mean_abs_shap": 1.55052,
+        "mean_pos_shap": 1.55052
+      },
+      {
+        "feature": "log_ratio_fornecedor",
+        "rotulo_pt": "Razão valor vs mediana do fornecedor",
+        "mean_abs_shap": 1.41451,
+        "mean_pos_shap": 1.3915
+      },
+      {
+        "feature": "eh_recesso_parlamentar",
+        "rotulo_pt": "Emissão em recesso parlamentar",
+        "mean_abs_shap": 0.59208,
+        "mean_pos_shap": 0.46844
+      },
+      {
+        "feature": "eh_fim_de_semana",
+        "rotulo_pt": "Emissão em fim de semana",
+        "mean_abs_shap": 0.45494,
+        "mean_pos_shap": 0.30007
+      },
+      {
+        "feature": "log_soma_dia",
+        "rotulo_pt": "Valor acumulado no mesmo dia",
+        "mean_abs_shap": 0.38336,
+        "mean_pos_shap": 0.38055
+      },
+      {
+        "feature": "log_vlr_liquido",
+        "rotulo_pt": "Valor líquido (escala log)",
+        "mean_abs_shap": 0.37407,
+        "mean_pos_shap": 0.37124
+      },
+      {
+        "feature": "log_notas_mesmo_dia",
+        "rotulo_pt": "Fracionamento (notas no mesmo dia)",
+        "mean_abs_shap": 0.26218,
+        "mean_pos_shap": 0.14842
+      },
+      {
+        "feature": "ratio_glosa",
+        "rotulo_pt": "Proporção de glosa sobre a nota",
+        "mean_abs_shap": 0.2423,
+        "mean_pos_shap": 0.18467
+      },
+      {
+        "feature": "forn_share_top_parl",
+        "rotulo_pt": "Dependência de único parlamentar",
+        "mean_abs_shap": 0.17511,
+        "mean_pos_shap": 0.1706
+      },
+      {
+        "feature": "forn_concentracao_hhi",
+        "rotulo_pt": "Concentração HHI do fornecedor",
+        "mean_abs_shap": 0.15195,
+        "mean_pos_shap": 0.15065
+      },
+      {
+        "feature": "eh_cpf_ou_sem_cnpj",
+        "rotulo_pt": "Fornecedor CPF ou sem CNPJ válido",
+        "mean_abs_shap": 0.14845,
+        "mean_pos_shap": 0.11142
+      },
+      {
+        "feature": "log_forn_total",
+        "rotulo_pt": "Volume total recebido pelo fornecedor",
+        "mean_abs_shap": 0.10609,
+        "mean_pos_shap": 0.01587
+      }
+    ],
+    "top_cases_explained": [
+      {
+        "rank_ensemble": 1,
+        "ano": 2024,
+        "data_emissao": "2024-12-03",
+        "uf": "NA",
+        "subcota": "Alimentação",
+        "fornecedor_mask": "03.346.***/****-30",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 14000.0,
+        "score_ensemble": 1.0,
+        "score_if": 0.99999,
+        "score_lof": 0.98995,
+        "red_flags_count": 1,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 1.0,
+            "shap_contribuicao": 3.303
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.3526
+          },
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 5.939,
+            "shap_contribuicao": 2.3445
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 2,
+        "ano": 2024,
+        "data_emissao": "2024-11-09",
+        "uf": "CE",
+        "subcota": "Hospedagem",
+        "fornecedor_mask": "00.000.***/****-10",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 24432.5,
+        "score_ensemble": 1.0,
+        "score_if": 1.0,
+        "score_lof": 0.99025,
+        "red_flags_count": 3,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.489,
+            "shap_contribuicao": 2.0846
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.0782
+          },
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 4.722,
+            "shap_contribuicao": 2.0512
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 14,
+        "ano": 2025,
+        "data_emissao": "2025-12-23",
+        "uf": "PE",
+        "subcota": "Divulgação Parlamentar",
+        "fornecedor_mask": "41.246.***/****-88",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 80000.0,
+        "score_ensemble": 0.99997,
+        "score_if": 1.0,
+        "score_lof": 0.98232,
+        "red_flags_count": 3,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.677,
+            "shap_contribuicao": 2.5609
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 24.061,
+            "shap_contribuicao": 2.0297
+          },
+          {
+            "feature": "robust_z_subcota_uf",
+            "rotulo_pt": "Desvio robusto na subcota+UF",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 1.9302
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 19,
+        "ano": 2024,
+        "data_emissao": "2024-07-14",
+        "uf": "SC",
+        "subcota": "Passagem Aérea (Reembolso)",
+        "fornecedor_mask": "00.000.***/****-10",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 30820.5,
+        "score_ensemble": 0.99996,
+        "score_if": 1.0,
+        "score_lof": 0.98464,
+        "red_flags_count": 2,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.699,
+            "shap_contribuicao": 2.6094
+          },
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 4.952,
+            "shap_contribuicao": 2.0584
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 19.166,
+            "shap_contribuicao": 1.6886
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 22,
+        "ano": 2024,
+        "data_emissao": "2024-12-12",
+        "uf": "BA",
+        "subcota": "Passagem Aérea (RPA)",
+        "fornecedor_mask": "02.012.***/****-60",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 29187.7,
+        "score_ensemble": 0.99995,
+        "score_if": 0.99983,
+        "score_lof": 0.99965,
+        "red_flags_count": 1,
+        "reason_codes": [
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 24.254,
+            "shap_contribuicao": 2.5693
+          },
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 3.136,
+            "shap_contribuicao": 2.1708
+          },
+          {
+            "feature": "robust_z_subcota_uf",
+            "rotulo_pt": "Desvio robusto na subcota+UF",
+            "valor_feature": 15.618,
+            "shap_contribuicao": 1.7403
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 23,
+        "ano": 2025,
+        "data_emissao": "2025-12-19",
+        "uf": "NA",
+        "subcota": "Alimentação",
+        "fornecedor_mask": "01.552.***/****-81",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 14250.0,
+        "score_ensemble": 0.99995,
+        "score_if": 0.99993,
+        "score_lof": 0.98861,
+        "red_flags_count": 1,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.694,
+            "shap_contribuicao": 2.8299
+          },
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 4.654,
+            "shap_contribuicao": 2.5096
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.4438
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 25,
+        "ano": 2025,
+        "data_emissao": "2026-01-03",
+        "uf": "CE",
+        "subcota": "Combustíveis e Lubrificantes",
+        "fornecedor_mask": "02.486.***/****-94",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 9345.0,
+        "score_ensemble": 0.99994,
+        "score_if": 0.99996,
+        "score_lof": 0.9699,
+        "red_flags_count": 2,
+        "reason_codes": [
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 3.513,
+            "shap_contribuicao": 2.0537
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 1.932
+          },
+          {
+            "feature": "robust_z_subcota_uf",
+            "rotulo_pt": "Desvio robusto na subcota+UF",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 1.8682
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 28,
+        "ano": 2024,
+        "data_emissao": "2024-10-18",
+        "uf": "TO",
+        "subcota": "Divulgação Parlamentar",
+        "fornecedor_mask": "30.317.***/****-36",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 108000.0,
+        "score_ensemble": 0.99994,
+        "score_if": 0.99992,
+        "score_lof": 0.98584,
+        "red_flags_count": 2,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.726,
+            "shap_contribuicao": 2.8032
+          },
+          {
+            "feature": "log_ratio_fornecedor",
+            "rotulo_pt": "Razão valor vs mediana do fornecedor",
+            "valor_feature": 3.118,
+            "shap_contribuicao": 2.2409
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.0769
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 29,
+        "ano": 2024,
+        "data_emissao": "2024-12-30",
+        "uf": "PE",
+        "subcota": "Divulgação Parlamentar",
+        "fornecedor_mask": "19.840.***/****-04",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 148500.0,
+        "score_ensemble": 0.99993,
+        "score_if": 0.99998,
+        "score_lof": 0.97784,
+        "red_flags_count": 2,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.592,
+            "shap_contribuicao": 2.364
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.1051
+          },
+          {
+            "feature": "robust_z_subcota_uf",
+            "rotulo_pt": "Desvio robusto na subcota+UF",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.0215
+          }
+        ]
+      },
+      {
+        "rank_ensemble": 30,
+        "ano": 2024,
+        "data_emissao": "2024-12-27",
+        "uf": "RN",
+        "subcota": "Divulgação Parlamentar",
+        "fornecedor_mask": "17.340.***/****-02",
+        "tipo_doc": "CNPJ",
+        "vlr_liquido_brl": 149000.0,
+        "score_ensemble": 0.99993,
+        "score_if": 0.99998,
+        "score_lof": 0.97532,
+        "red_flags_count": 2,
+        "reason_codes": [
+          {
+            "feature": "parl_share_no_mes",
+            "rotulo_pt": "Peso da nota no mês do parlamentar",
+            "valor_feature": 0.925,
+            "shap_contribuicao": 3.2248
+          },
+          {
+            "feature": "robust_z_subcota",
+            "rotulo_pt": "Desvio robusto na subcota (MAD)",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.0861
+          },
+          {
+            "feature": "robust_z_subcota_uf",
+            "rotulo_pt": "Desvio robusto na subcota+UF",
+            "valor_feature": 25.0,
+            "shap_contribuicao": 2.0331
+          }
+        ]
+      }
+    ]
+  }
+}
