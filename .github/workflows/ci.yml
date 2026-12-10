@@ -26,4 +26,4 @@ jobs:
           pip install requests truststore pandas numpy pyarrow duckdb scipy scikit-learn shap networkx matplotlib seaborn pytest
 
       - name: Executar suíte pytest (base sintética CEAP, ensemble, SHAP e NetworkX)
-        run: pytest -v
+        run: python -m pytest -v

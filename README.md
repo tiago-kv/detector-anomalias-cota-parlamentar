@@ -5,7 +5,7 @@
 ![Dados Oficiais](https://img.shields.io/badge/Dados-C%C3%A2mara%20dos%20Deputados%20CEAP%202024--2025-059669.svg)
 ![Compliance & Grafos](https://img.shields.io/badge/Stack-DuckDB%20%7C%20IF%20%7C%20LOF%20%7C%20SHAP%20%7C%20NetworkX-1d4ed8.svg)
 
-Projeto ponta a ponta de **Compliance, Antifraude e Auditoria Pública** sobre **442.023 registros oficiais** da **Cota para o Exercício da Atividade Parlamentar (CEAP — Câmara dos Deputados, 2024 e 2025, R\$ 514,36 milhões em desembolsos positivos)**, combinando:
+Projeto ponta a ponta de **Compliance, Antifraude e Auditoria Pública** sobre **442.023 registros oficiais** da **Cota para o Exercício da Atividade Parlamentar (CEAP — Câmara dos Deputados, 2024 e 2025, R&#36; 514,36 milhões em desembolsos positivos)**, combinando:
 - **Engenharia de Features Comportamentais em DuckDB + Pandas** (separação auditável de 19.897 estornos, MAD Z-Score por subcota e subcota+UF, fracionamento no mesmo dia, concentração HHI de fornecedores e calendário de recesso/fim de semana);
 - **Ensemble Não Supervisionado de Consenso:** Baseline **Robust MAD Z-Score** + **Isolation Forest** + **LOF estratificado por subcota (distância Manhattan L1)** combinados por fusão de cauda superior (`-log(1 - p)`);
 - **Explicabilidade Individual via SHAP (`TreeExplainer`)** gerando *reason codes* auditáveis por nota fiscal;
@@ -15,13 +15,13 @@ Projeto ponta a ponta de **Compliance, Antifraude e Auditoria Pública** sobre *
 
 ---
 
-## Principais Resultados Executivos (CEAP 2024–2025)
+## Resultados (CEAP 2024–2025)
 
-| Pergunta de Auditoria / Negócio | Achado Quantificado (422.126 desembolsos positivos | R\$ 514,36 mi) |
+| Questão de Auditoria | Achado Quantificado (422.126 desembolsos positivos — R&#36; 514,36 mi) |
 | :--- | :--- |
-| **Q1 — Redução do Esforço de Auditoria (`Lift@K` e `2024 → 2025`)** | Auditando apenas **2% das notas (`8.443` notas — redução de 98% do esforço manual)**, o **Ensemble de Consenso** captura **`47,7%` do volume financeiro de alto risco (`Lift 23,8x`)** e **`37,4%` dos casos multi-sinal (`Lift 18,7x`)**, superando todos os modelos isolados. No **Top 5% (−95% notas)** captura **`81,5%` do valor de risco (`Lift 16,3x`)**; no treino **2024 → teste 2025 *out-of-time*** mantém `Lift@5% = 13,0x` com **55/100 fornecedores** persistentes. |
-| **Q2 — Consenso Anti-Ruído & Tipologias por Subcota** | Exigir consenso **`IF ∩ LOF`** no Top 5% reduz a fila de alertas em **−83,8%** (`21.107` → `3.410` notas) enquanto eleva a precisão de alto risco de **`19,8%` → `31,1%` (+57% relativo)**. *Divulgação Parlamentar* (`R$ 43,4 mi` no Top 2%) e *Manutenção de Escritório* (`R$ 15,2 mi`) concentram valores extremos e fornecedores exclusivos, enquanto *Alimentação* (`53,2%`) e *Locação de Veículos* (`42,7%`) destacam fracionamento/duplicidade. |
-| **Q3 — Grafo Bipartido `Parlamentar ↔ Fornecedor` (`NetworkX`)** | Rede de **628 parlamentares ↔ 32.363 fornecedores (`72.390` arestas)** com estrutura bimodal e alta modularidade regional (`Q = 0,760`): **556 CNPJs exclusivos de alto valor (grau = 1, $\ge$ R\$ 100 mil)** movimentam **R\$ 107,81 milhões (`20,96%` de toda a CEAP)** — liderados por *Divulgação* (`324 CNPJs`, R\$ 67,4 mi) — enquanto apenas **183 *hubs* nacionais (`0,57%`)** movem **R\$ 132,10 mi (`25,68%`)**. |
+| **Redução do esforço de auditoria (`Lift@K` e `2024 → 2025`)** | Auditando apenas **2% das notas (`8.443` notas — redução de 98% do esforço manual)**, o **Ensemble de Consenso** captura **`47,7%` do volume financeiro de alto risco (`Lift 23,8x`)** e **`37,4%` dos casos multi-sinal (`Lift 18,7x`)**, superando todos os modelos isolados. No **Top 5% (−95% notas)** captura **`81,5%` do valor de risco (`Lift 16,3x`)**; no treino **2024 → teste 2025 *out-of-time*** mantém `Lift@5% = 13,0x` com **55/100 fornecedores** persistentes. |
+| **Consenso anti-ruído e tipologias por subcota** | Exigir consenso **`IF ∩ LOF`** no Top 5% reduz a fila de alertas em **−83,8%** (`21.107` → `3.410` notas) enquanto eleva a precisão de alto risco de **`19,8%` → `31,1%` (+57% relativo)**. *Divulgação Parlamentar* (`R$ 43,4 mi` no Top 2%) e *Manutenção de Escritório* (`R$ 15,2 mi`) concentram valores extremos e fornecedores exclusivos, enquanto *Alimentação* (`53,2%`) e *Locação de Veículos* (`42,7%`) destacam fracionamento/duplicidade. |
+| **Grafo bipartido `Parlamentar ↔ Fornecedor` (`NetworkX`)** | Rede de **628 parlamentares ↔ 32.363 fornecedores (`72.390` arestas)** com estrutura bimodal e alta modularidade regional (`Q = 0,760`): **556 CNPJs exclusivos de alto valor (grau = 1, ≥ R&#36; 100 mil)** movimentam **R&#36; 107,81 milhões (`20,96%` de toda a CEAP)** — liderados por *Divulgação* (`324 CNPJs`, R&#36; 67,4 mi) — enquanto apenas **183 *hubs* nacionais (`0,57%`)** movem **R&#36; 132,10 mi (`25,68%`)**. |
 
 ---
 
@@ -35,7 +35,7 @@ Projeto ponta a ponta de **Compliance, Antifraude e Auditoria Pública** sobre *
 
 ## 2. Benchmark de Detectores, Explicabilidade SHAP e Grafos (`02_model.ipynb`)
 
-### Comparativo de Eficiência de Auditoria — Top 2% das Notas (`8.443` notas | −98% de esforço)
+### Comparativo de Eficiência de Auditoria — Top 2% das Notas (`8.443` notas, −98% de esforço)
 
 | Detector Não Supervisionado | Recall Alto Risco | Lift Alto Risco | Valor de Risco Capturado | Lift Valor Risco | Recall Duplicatas Exatas (*held-out*) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -55,7 +55,7 @@ Projeto ponta a ponta de **Compliance, Antifraude e Auditoria Pública** sobre *
 
 ```text
 detector-anomalias-cota-parlamentar/
-├── .github/workflows/ci.yml           # CI: pytest -v em Python 3.11 (base sintética CEAP)
+├── .github/workflows/ci.yml           # CI: python -m pytest -v em Python 3.11 (base sintética CEAP)
 ├── data/
 │   ├── raw/                           # Ignorado no Git (CSVs/ZIPs oficiais 2024–2025 ~150 MB)
 │   └── processed/                     # Ignorado no Git (ceap_features.parquet e ceap_scored.parquet)
@@ -63,7 +63,7 @@ detector-anomalias-cota-parlamentar/
 │   ├── 01_eda.ipynb                   # Auditoria de estornos, heavy-tail, sazonalidade e red flags
 │   └── 02_model.ipynb                 # Lift@K, consenso IF∩LOF, SHAP e grafo bipartido NetworkX
 ├── reports/
-│   ├── figures/                       # 7 figuras executivas 300 DPI (01 a 07)
+│   ├── figures/                       # Gráficos de EDA, modelos, SHAP e grafo (01 a 07)
 │   ├── data_quality_summary.json      # Auditoria leve de estornos, contagens e prevalência
 │   ├── anomaly_metrics.json           # Curvas Lift@K, OOT 2024->2025, concordância e SHAP
 │   └── graph_metrics.json             # Métricas da rede NetworkX, exclusivos e comunidades
@@ -76,14 +76,14 @@ detector-anomalias-cota-parlamentar/
 ├── tests/
 │   └── test_pipeline.py               # Suíte pytest (portabilidade, estornos, ensemble, SHAP, grafo)
 ├── DECISOES.md                        # Decisões metodológicas, iteração do LOF e ética
-├── PLANO_EXECUCAO.md                  # Escopo, perguntas de auditoria e critérios de aceite
-├── RELATORIO_ENTREGA.md               # Balanço final consolidado e comandos de publicação
+├── LICENSE
+├── pytest.ini
 └── requirements.txt                   # Dependências fixadas (Python 3.11)
 ```
 
 ---
 
-## 4. Como Reproduzir Localmente
+## 4. Reprodução
 
 ```bash
 # 1. Clonar e criar ambiente virtual isolado (Python 3.11)
@@ -106,5 +106,5 @@ python -m src.models
 python -m src.graph_analysis
 
 # 4. Executar suíte de testes automatizados (sem rede, base sintética)
-pytest -v
+python -m pytest -v
 ```
